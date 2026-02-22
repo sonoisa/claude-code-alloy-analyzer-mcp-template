@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alloy": {
+      "command": "node",
+      "args": ["dev_tools/mcp-server-alloy"]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-alloy-analyzer-mcp-template",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "workspaceFolder": "/workspaces/claude-code-alloy-analyzer-mcp-template",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "24.13.1"
+    },
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "17",
+      "installMaven": true
+    },
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  },
+  "postCreateCommand": "cd dev_tools/mcp-server-alloy && npm install && npm run build"
+}
