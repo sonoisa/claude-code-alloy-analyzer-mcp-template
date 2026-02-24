@@ -1,3 +1,11 @@
 {
-  "enableAllProjectMcpServers": true
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "alloy"
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__alloy__execute_alloy"
+    ]
+  }
 }

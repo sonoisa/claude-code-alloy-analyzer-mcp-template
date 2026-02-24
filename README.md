@@ -1,6 +1,6 @@
 # claude-code-alloy-analyzer-mcp-template
 
-[Alloy Analyzer]()を用いて仕様を検証するためのMCPサーバーです。
+[Alloy Analyzer](https://alloytools.org)を用いて仕様を検証するためのMCPサーバーです。
 
 ## 起動方法
 
